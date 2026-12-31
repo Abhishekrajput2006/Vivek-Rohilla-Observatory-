@@ -1,0 +1,1 @@
+import{Bt as e,Rt as t,Xt as n}from"./630ba094.u-9_DnRH.js";import{FM as r,Xj as i}from"./6ec9a0fa.B2eJibHz.js";function a({storageKey:a,when:o,run:s}){let{source:c,persistence:l}=i(),u=n(!1);t(()=>{u.current||o.value&&e(()=>{u.current=!0;let e={scope:r(c)};l?.get(a,e)||(l?.createUpdate(a,e)(!0),s())})})}export{a as t};

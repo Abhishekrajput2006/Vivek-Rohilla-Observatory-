@@ -1,0 +1,1 @@
+import{xO as e}from"./6ec9a0fa.B2eJibHz.js";function t(t,n){try{return{event:t,context:e(n),__brand:`PreparedEventRefineryPayload`}}catch(e){return{__brand:`PreparedEventRefineryPayload`,error:e}}}export{t};

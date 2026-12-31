@@ -1,0 +1,31 @@
+/*
+ * The Typekit service used to deliver this font or fonts for use on websites
+ * is provided by Adobe and is subject to these Terms of Use
+ * http://www.adobe.com/products/eulas/tou_typekit. For font license
+ * information, see the list below.
+ *
+ * host-grotesk:
+ *   - http://typekit.com/eulas/0000000000000000776097eb
+ * nasalization:
+ *   - http://typekit.com/eulas/00000000000000007735e470
+ *
+ * © 2009-2026 Adobe Systems Incorporated. All Rights Reserved.
+ */
+/*{"last_published":"2026-07-15 01:13:24 UTC"}*/
+
+@import url("./p_ae40dc36.css");
+
+@font-face {
+font-family:"nasalization";
+src:url("../images/af/27a482/00000000000000007735e470/31/l_71080cad.bin") format("woff2"),url("../images/af/27a482/00000000000000007735e470/31/d_71080cad.bin") format("woff"),url("../images/af/27a482/00000000000000007735e470/31/a_71080cad.bin") format("opentype");
+font-display:auto;font-style:normal;font-weight:400;font-stretch:normal;
+}
+
+@font-face {
+font-family:"host-grotesk";
+src:url("../images/af/59c2cc/0000000000000000776097eb/31/l_711a252e.bin") format("woff2"),url("../images/af/59c2cc/0000000000000000776097eb/31/d_711a252e.bin") format("woff"),url("../images/af/59c2cc/0000000000000000776097eb/31/a_711a252e.bin") format("opentype");
+font-display:auto;font-style:normal;font-weight:500;font-stretch:normal;
+}
+
+.tk-nasalization { font-family: "nasalization",sans-serif; }
+.tk-host-grotesk { font-family: "host-grotesk",sans-serif; }

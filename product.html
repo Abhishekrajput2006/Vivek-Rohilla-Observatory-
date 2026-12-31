@@ -1,0 +1,81 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Reserve | Vivek Rohilla Observatory</title><style>
+*{box-sizing:border-box}body{margin:0;background:#242424;color:#eee;font:15px/1.6 system-ui,sans-serif}a,a:hover{color:inherit;text-decoration:none}
+nav{display:flex;flex-wrap:wrap;gap:22px;align-items:center;padding:12px 3%;background:#0b0d14}nav .b{display:flex;gap:10px;align-items:center;font-weight:700;margin-right:auto}nav img{height:42px}
+main,.w{max-width:1360px;margin:auto;padding:24px 3%}main{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr));gap:48px;align-items:start}
+.g{display:grid;grid-template-columns:70px 1fr;gap:10px;align-content:start}img.t{width:70px;height:70px;object-fit:cover;cursor:pointer;display:block;margin-bottom:10px}#photo{width:100%;aspect-ratio:1;object-fit:cover}
+h1{margin:0;line-height:1.2}button,input,select{font:inherit;color:#fff;background:#2e2e2e;border:1px solid #555;border-radius:8px;padding:11px}button{cursor:pointer}
+.on{border-color:#93dbb4}.row{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0}.box{border:1px solid #93dbb4;border-radius:12px;padding:14px;margin:8px 0}
+.cta{width:100%;background:#93dbb4;color:#111;font-weight:700;border:0;margin:4px 0}.buy{width:100%;background:#25d366;color:#111;font-weight:700;border:0;border-radius:30px}
+#cart input,#cart select{width:100%;margin:4px 0}.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:12px;text-align:center}.cards img{width:100%;aspect-ratio:1;object-fit:cover}
+footer{text-align:center;padding:24px;background:#0b0d14}
+.reach{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:24px}.reach div{border:1px solid #555;border-radius:12px;padding:8px 22px}.reach h3{font-size:30px;margin:12px 0}table{width:100%;border-collapse:collapse}td{border-bottom:1px solid #555;padding:12px;vertical-align:top}td:first-child{width:30%;font-weight:700}
+</style></head><body>
+<nav><a class="b" href="index.html"><img src="images/vivek-logo.png" alt="">Vivek Rohilla Observatory</a><a href="index.html">Home</a><a href="about.html">About Us</a><a href="rent.html">Rent a Scope</a><a href="remote-imaging.html">Remote Imaging 101</a><a href="contact.html">Contact Us</a><a href="#cart">Cart (<span id="count">0</span>)</a></nav><style id="vr-mob">@media(min-width:861px){.vr-top,nav>.top{display:contents}}
+.vr-burger{display:none}
+@media(max-width:860px){
+nav.vr-js{display:flex;flex-wrap:nowrap;flex-direction:column;align-items:stretch;gap:0}
+.vr-js .vr-burger{display:block;width:44px;height:44px;padding:10px;background:none;border:1px solid #444;border-radius:8px;color:#fff;cursor:pointer}
+.vr-burger i{display:block;height:2px;margin:4px 0;background:currentColor}
+}
+@media(max-width:860px){nav.vr-js .top{display:flex;align-items:center;justify-content:space-between;gap:10px}nav.vr-js>a{display:none;padding:12px 4px;border-top:1px solid #222}nav.vr-js.open>a{display:block}}</style><script>(function(){var n=document.querySelector('nav'),t=document.createElement('div');t.className='top';n.prepend(t);t.append(n.querySelector('a.b'));var host=n,box=t;var b=document.createElement('button');b.type='button';b.className='vr-burger';b.setAttribute('aria-label','Menu');b.setAttribute('aria-expanded','false');b.innerHTML='<i></i><i></i><i></i>';box.append(b);host.classList.add('vr-js');
+function set(o){host.classList.toggle('open',o);b.setAttribute('aria-expanded',o)}b.onclick=function(){set(!host.classList.contains('open'))};
+document.addEventListener('keydown',function(e){if(e.key==='Escape')set(false)});host.addEventListener('click',function(e){if(e.target.closest('a'))set(false)})})()</script>
+<main><div class="g"><div id="thumbs"></div><img id="photo" alt=""></div><div>
+<small>VIVEK ROHILLA OBSERVATORY</small><h1 id="name"></h1><h2 id="price"></h2><small>Services are priced and billed in US dollars.</small>
+<div id="opts"><p>Add on</p><div class="row" id="adds"></div></div>
+<p><b>Purchase options</b></p><div class="box"><b id="plan"></b><br><span id="plantext"></span></div>
+<div class="row"><input id="qty" type="number" min="1" value="1" aria-label="Quantity" style="width:80px"><button class="cta" id="add" style="flex:1;width:auto">ADD TO CART</button></div>
+<button class="buy" id="buy">Buy now on WhatsApp</button><p style="text-align:center"><a href="#cart">More payment options</a></p>
+<div id="desc"></div></div></main>
+<div class="w"><h2>Product details</h2><div id="info"></div></div>
+<div class="w" id="cart"><h2>Your cart</h2><div id="items"></div>
+<form id="f"><input id="nm" placeholder="Your name" required><input id="ph" type="tel" placeholder="Phone number" required><input id="city" placeholder="City and country" required>
+<select id="pay"><option>UPI</option><option>Bank transfer</option><option>PayPal</option><option>Debit or credit card</option></select><p>Payment details are confirmed with you on WhatsApp.</p><button class="cta">CHECKOUT ON WHATSAPP</button></form></div>
+<div class="w"><h2>You may also like</h2><div class="cards" id="more"></div></div>
+<div class="w"><h2 style="font-size:40px">Reach us</h2><div class="reach"><div><h3>Call</h3><p>+91-9871836615</p></div><div><h3>WhatsApp</h3><p>+91 93155 41034</p></div><div><h3>Address</h3><p>Village Kanakchoury, Rudraprayag Pokhari Road</p></div></div></div>
+<footer>Vivek Rohilla Observatory<br>Village Kanakchoury, Rudraprayag Pokhari Road, Rudraprayag, Uttarakhand, 246442<br><a href="tel:+919871836615">Mobile: +91-9871836615</a> · <a href="https://wa.me/919315541034">WhatsApp: +91 93155 41034</a><br><a href="https://www.google.com/maps?q=30.382460002965374,79.1116984300364">Location on Google Maps</a></footer>
+<script>
+const S='images/vro/',R='images/cdn/shop/files/seestar-s30-pro-rental_3cade2e4.jpg',Q='images/s/files/1/0698/0786/6113/files/seestar-s50-pro-rental_68f2f2da.jpg';
+const P={seestar:['Seestar Bar Spot',99,S+'smart.webp','12″','For smart telescopes such as ZWO Seestar and DwarfLab, hosted on a shared bar.'],
+mini:['Mini Pier',149,S+'mini.webp','32″','A compact, stable pier for small refractors and camera lens rigs on harmonic mounts.'],
+lite:['Lite Pier',199,S+'lite.webp','48″','For small to mid refractors, Newtonians, RCs and SCTs.'],
+standard:['Standard Pier',299,S+'std.webp','58″','For mid to large refractors, SCTs and Newtonians.'],
+heavy:['Heavy Pier',399,S+'heavy.webp','96″','For large telescopes, including 180 mm refractors and 14 inch CDKs or SCTs.'],
+s30:['Seestar S30 Pro Rental',99,R,'','Run a Seestar S30 Pro from home. $1 to reserve.'],
+s50:['Seestar S50 Pro Rental',129,Q,'','Run a Seestar S50 Pro from home. $1 to reserve.'],
+cam662:['Pier Cam ASI 662MC set',245,S+'night.webp','','Close view of your mount, rig and cables.'],
+cam676:['Pier Cam ASI 676MC upgrade',440,S+'night.webp','','Ultra wide, all sky style view of your rig.']};
+const $=i=>document.getElementById(i),k=new URLSearchParams(location.search).get('p'),id=P[k]?k:'mini',[n,pr,im,sw,d]=P[id];
+const cam=id.startsWith('cam'),rent=id=='s30'||id=='s50',pier=!cam&&!rent,mo=cam?'':' / month';
+let extra=['No',0],cart=[];try{cart=JSON.parse(localStorage.getItem('vrcart'))||[]}catch(e){}
+$('name').textContent=n;$('price').textContent='$'+pr+mo;$('photo').src=im;$('opts').hidden=!pier;
+$('plan').textContent=pier?'Reservation deposit $'+pr:rent?'Reserve for $1':'One time purchase $'+pr;
+$('plantext').textContent=pier?'Refundable deposit equal to one month. Monthly service is billed separately.':rent?'Then $'+pr+' per month.':'Installed free on your pier.';
+const t=[im,S+(id=='mini'?'std':'mini')+'.webp'];$('thumbs').innerHTML=(rent||cam?[im]:t).map(x=>`<img class="t" src="${x}" alt="">`).join('');
+$('thumbs').onclick=e=>{if(e.target.src)$('photo').src=e.target.src};
+[['No',0],['Pier Cam 662MC',245],['Pier Cam 676MC',440]].forEach((a,i)=>{const b=document.createElement('button');b.textContent=a[0]+(a[1]?' (+$'+a[1]+')':'');if(!i)b.className='on';b.onclick=()=>{extra=a;[...$('adds').children].forEach(c=>c.className='');b.className='on'};$('adds').append(b)});
+let h='<p>'+d+'</p>';
+if(pier){h+='<p>Deposit $'+pr+' once, then $'+pr+' per month. No minimum term.</p><h3>Please be aware</h3><ul>'+(id=='mini'?'<li>iOptron CEM and EQ5/EQ6 mounts do not fit on Mini piers.</li><li>Piggyback and side by side systems are not accommodated.</li><li>The only flat panel allowed is the DeepSkyDad OFP2.</li>':'<li>Check your swing diameter before you reserve.</li>')+'</ul><p><b>Swing diameter limit:</b> '+sw+'</p><p><b>Basic technical support (included):</b> lens caps for calibration frames, reseating USB cables, power cycling and sanity checks.</p><p><b>Advanced technical support ($50/hr):</b> collimation, tip tilt, extra polar alignments, setup or filter changes, camera rotation and remote tech support.</p><p><b>Disassembly fee:</b> $149</p>'}
+$('desc').innerHTML=h;
+function item(){const q=Math.max(1,+$('qty').value||1),e=pier?extra:['No',0];return{n,q,a:e[0],t:(pr+e[1])*q}}
+function draw(){$('count').textContent=cart.length;$('f').hidden=!cart.length;$('items').innerHTML=cart.length?cart.map((c,i)=>`<div class="box">${c.n} × ${c.q}, add on: ${c.a}, $${c.t} <button data-i="${i}">Remove</button></div>`).join(''):'<p>Your cart is empty.</p>';try{localStorage.setItem('vrcart',JSON.stringify(cart))}catch(e){}}
+$('add').onclick=()=>{cart.push(item());draw();$('add').textContent='ADDED TO CART'};
+$('buy').onclick=()=>{cart.push(item());draw();$('cart').scrollIntoView()};
+$('items').onclick=e=>{if(e.target.dataset.i){cart.splice(e.target.dataset.i,1);draw()}};
+$('f').onsubmit=e=>{e.preventDefault();const m=['New order',...cart.map(c=>`${c.n} x${c.q}, add on: ${c.a}, $${c.t}`),'Payment: '+$('pay').value,'Name: '+$('nm').value,'Phone: '+$('ph').value,'City: '+$('city').value].join('\n');location.href='https://wa.me/919315541034?text='+encodeURIComponent(m)};
+$('more').innerHTML=Object.keys(P).filter(x=>x!=id).slice(0,5).map(x=>`<a href="product.html?p=${x}"><img src="${P[x][2]}" alt=""><br>${P[x][0]}<br>$${P[x][1]}</a>`).join('');
+const X={
+seestar:['Best for first time remote observers with a small smart telescope. Your scope sits on a shared bar and you control it through its app.','ZWO Seestar S30, S50, S30 Pro, S50 Pro and DwarfLab Mini','Shared bar, not a dedicated pier'],
+mini:['Best for a small, light rig. It suits wide field imaging of large nebulae and galaxies with a short refractor or camera lens.','Small refractors and camera lenses on harmonic mounts','No iOptron CEM or EQ5/EQ6 mounts, no piggyback or side by side'],
+lite:['A good step up when your rig is too big for a Mini pier. It is the first pier size that supports piggyback and side by side setups.','Small to mid refractors, Newtonians, RCs and SCTs on mounts such as AM5, AM7, CEM70 and EQ6','Extra telescope: $100 per month'],
+standard:['Made for serious deep sky imaging with mid to large telescopes and heavier mounts.','Mounts such as AM7, Astro-Physics Mach2, Paramount MX and CEM70','Extra telescope: $100 per month'],
+heavy:['For the largest instruments that need the most space and support.','180 mm refractors and 14 inch CDKs or SCTs on mounts such as Planewave L-350 and Paramount ME II','Extra telescope: $100 per month'],
+s30:['A compact smart telescope you can use without buying or shipping any equipment. EQ wedge included.','Beginners who want to start quickly','Month to month. Ask us about the current lead time.'],
+s50:['A larger aperture smart telescope than the S30, run from your phone. EQ wedge included.','Beginners who want more reach for galaxies and nebulae','Month to month. Ask us about availability.'],
+cam662:['A camera with mounting bracket that shows your mount and rig up close, so you can check slews, cables and dew.','Any of our piers, new or existing','Free installation'],
+cam676:['An ultra wide camera with mounting bracket that shows your rig and the sky around it.','Any of our piers, new or existing','Free installation']};
+const rows=[['About',X[id][0]],[cam?'Fits':'Suitable for',X[id][1]],['Good to know',X[id][2]]];
+if(pier){rows.push(['Swing diameter',sw],['Included','Mounting point, 24/7 power, internet and basic technical support'],['Price','$'+pr+' per month, plus a refundable deposit of $'+pr],['How it works','Reserve, send your equipment, we install and align it, then you image from home'])}else rows.push(['Price','$'+pr+mo]);
+$('info').innerHTML='<table>'+rows.map(r=>`<tr><td>${r[0]}</td><td>${r[1]}</td></tr>`).join('')+'</table>';
+draw();
+</script></body></html>

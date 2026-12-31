@@ -1,0 +1,1 @@
+import{Qt as e}from"./630ba094.u-9_DnRH.js";import{Xj as t}from"./6ec9a0fa.B2eJibHz.js";import{vt as n}from"./696a529e.BWOgw1Z-.js";function r(){let{shop:r,shopPay:i,checkout:a}=t();return{updateCheckoutAddress:e((e,t=!1)=>n({shop:r,shopPay:i,checkout:a},{...e,skipNegotiation:t}),[a,r,i])}}export{r as t};

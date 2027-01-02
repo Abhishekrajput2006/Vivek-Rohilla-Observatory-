@@ -15,7 +15,7 @@ footer{text-align:center;padding:24px;background:#0b0d14}
 .vg figure{flex:0 0 min(320px,80vw);margin:0;scroll-snap-align:start}.vg img{width:100%;height:420px;object-fit:cover;border-radius:12px}.vg-badge{border:1px solid #92dbb4;border-radius:20px;padding:4px 14px}
 .vr-hero .slides img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;transition:opacity 1.2s}.vr-hero .slides img.on{opacity:1}
 .vr-note{text-align:center;max-width:800px;margin:16px auto;padding:0 20px;color:#fff}</style></head><body>
-<nav><a class="b" href="index.html"><img src="images/vro/logo.webp" alt="">Vivek Rohilla Observatory</a><a href="index.html">Home</a><a href="about.html">About Us</a><a href="rent.html">Rent a Scope</a><a href="telescope-anatomy.html">Telescope Anatomy</a><a href="contact.html">Contact Us</a><a href="#cart">Cart (<span id="count">0</span>)</a></nav><style id="vr-mob">@media(min-width:861px){.vr-top,nav>.top{display:contents}}
+<nav><a class="b" href="index.html"><img src="images/vro/logo.webp" alt=""><span>Vivek Rohilla Observatory<small style="display:block;font-size:12px;font-weight:400">Powered &amp; supported by<!-- after domain registration: www.indianwebtelescopes.com --></small></span></a><a href="index.html">Home</a><a href="about.html">About Us</a><a href="rent.html">Rent a Scope</a><a href="telescope-anatomy.html">Telescope Anatomy</a><a href="contact.html">Contact Us</a><a href="#cart">Cart (<span id="count">0</span>)</a></nav><style id="vr-mob">@media(min-width:861px){.vr-top,nav>.top{display:contents}}
 .vr-burger{display:none}
 @media(max-width:860px){
 nav.vr-js{display:flex;flex-wrap:nowrap;flex-direction:column;align-items:stretch;gap:0}
@@ -26,7 +26,7 @@ nav.vr-js{display:flex;flex-wrap:nowrap;flex-direction:column;align-items:stretc
 function set(o){host.classList.toggle('open',o);b.setAttribute('aria-expanded',o)}b.onclick=function(){set(!host.classList.contains('open'))};
 document.addEventListener('keydown',function(e){if(e.key==='Escape')set(false)});host.addEventListener('click',function(e){if(e.target.closest('a'))set(false)})})()</script>
 <main><div class="g"><div id="thumbs"></div><img id="photo" alt=""></div><div>
-<small>VIVEK ROHILLA OBSERVATORY</small><h1 id="name"></h1><h2 id="price"></h2><small>Services are priced and billed in US dollars.</small>
+<small>VIVEK ROHILLA OBSERVATORY</small><h1 id="name"></h1><h2 id="price"></h2><small>Prices are shown in US dollars and Indian rupees.</small>
 <div id="opts"><p>Add on</p><div class="row" id="adds"></div></div>
 <p><b>Purchase options</b></p><div class="box"><b id="plan"></b><br><span id="plantext"></span></div>
 <div class="row"><input id="qty" type="number" min="1" value="1" aria-label="Quantity" style="width:80px"><button class="cta" id="add" style="flex:1;width:auto">ADD TO CART</button></div>
@@ -35,52 +35,53 @@ document.addEventListener('keydown',function(e){if(e.key==='Escape')set(false)})
 <div class="w"><h2>Product details</h2><div id="info"></div></div>
 <div class="w" id="cart"><h2>Your cart</h2><div id="items"></div>
 <form id="f"><input id="nm" placeholder="Your name" required><input id="ph" type="tel" placeholder="Phone number" required><input id="city" placeholder="City and country" required>
-<select id="pay"><option>UPI</option><option>Bank transfer</option><option>PayPal</option><option>Debit or credit card</option></select><p>Payment details are confirmed with you on WhatsApp.</p><button class="cta">CHECKOUT ON WHATSAPP</button></form></div>
+<select id="pay"><option>Bank transfer</option><option>Paytm</option></select><p>Payment details are confirmed with you on WhatsApp.</p><button class="cta">CHECKOUT ON WHATSAPP</button></form></div>
 <div class="w"><h2>You may also like</h2><div class="cards" id="more"></div></div>
 <div class="w"><h2 style="font-size:40px">Reach us</h2><div class="reach"><div><h3>Call</h3><p>+91-9871836615</p></div><div><h3>WhatsApp</h3><p>+91 93155 41034</p></div><div><h3>Address</h3><p>Village Kanakchoury, Rudraprayag Pokhari Road</p></div></div></div>
 <footer>Vivek Rohilla Observatory<br>Village Kanakchoury, Rudraprayag Pokhari Road, Rudraprayag, Uttarakhand, 246442<br><a href="tel:+919871836615">Mobile: +91-9871836615</a> · <a href="https://wa.me/919315541034">WhatsApp: +91 93155 41034</a><br><a href="https://www.google.com/maps?q=30.382460002965374,79.1116984300364">Location on Google Maps</a></footer>
 <script>
 const S='images/vro/',R='images/seestar-s30.jpg',Q='images/seestar-s50.jpg';
 const P={seestar:['Seestar Bar Spot',53,S+'smart.webp','12″','For smart telescopes such as ZWO Seestar and DwarfLab, hosted on a shared bar.'],
-mini:['Mini Pier',105,S+'mini.webp','32″','A compact, stable pier for small refractors and camera lens rigs on harmonic mounts.'],
-lite:['Lite Pier',126,S+'lite.webp','48″','For small to mid refractors, Newtonians, RCs and SCTs.'],
-standard:['Standard Pier',158,S+'std.webp','58″','For mid to large refractors, SCTs and Newtonians.'],
-heavy:['Heavy Pier',211,S+'heavy.webp','96″','For large telescopes, including 180 mm refractors and 14 inch CDKs or SCTs.'],
+mini:['Mini Pier',105,S+'heavy.webp','32″','A compact, stable pier for small refractors and camera lens rigs on harmonic mounts.'],
+lite:['Lite Pier',126,S+'lite.webp','48″','Small to mid refractors, 5″ / 6″ Newtonians, RCs and SCTs on AM3 / EQ3 / similar mount.'],
+standard:['Standard Pier',158,S+'mini.webp','58″','Mid size refractors, SCTs, 8″ / 10″ Newtonians on AM5 / EQ5 / similar mount.'],
+heavy:['Heavy Pier',211,S+'std.webp','96″','Large size refractors, SCTs, RCs, 12″ / 14″ Newtonians on Dob / heavy mounts.'],
 s30:['Seestar S30 Rental',53,R,'','Run a Seestar S30 Pro from home. $2 to reserve.'],
 s50:['Seestar S50 Rental',53,Q,'','Run a Seestar S50 Pro from home. $2 to reserve.'],
 cam662:['HD CCTV Camera',27,S+'night.webp','','Close view of your mount, rig and cables.'],
 cam676:['Mono / OSC Camera',300,S+'night.webp','','Ultra wide, all sky style view of your rig.']};
+const INR={0:0,2:200,27:2500,53:5035,105:10000,126:12000,149:14150,158:15000,211:20000,300:30000},M=n=>'$'+n+' (Rs '+INR[n].toLocaleString('en-IN')+')';
 const $=i=>document.getElementById(i),k=new URLSearchParams(location.search).get('p'),id=P[k]?k:'mini',[n,pr,im,sw,d]=P[id];
 const cam=id.startsWith('cam'),rent=id=='s30'||id=='s50',pier=!cam&&!rent,mo=cam?'':' / month';
-let extra=['No',0],cart=[];try{cart=JSON.parse(localStorage.getItem('vrcart'))||[]}catch(e){}
-$('name').textContent=n;$('price').textContent='$'+pr+mo;$('photo').src=im;$('opts').hidden=!pier;
-$('plan').textContent=pier?'Reservation deposit $'+pr:rent?'Reserve for $2':'One time purchase $'+pr;
-$('plantext').textContent=pier?'One time deposit equal to one month (non-refundable). Monthly service is billed separately.':rent?'Then $'+pr+' per month.':'Installed free on your pier.';
-const t=[im,S+(id=='mini'?'std':'mini')+'.webp'];$('thumbs').innerHTML=(rent||cam?[im]:t).map(x=>`<img class="t" src="${x}" alt="">`).join('');
+let extra=['No',0],cart=[];try{cart=JSON.parse(localStorage.getItem('vrcart2'))||[]}catch(e){}
+$('name').textContent=n;$('price').textContent=id=='cam676'?'$300 - $400 (Rs 30,000 - 38,000)':M(pr)+mo;$('photo').src=im;$('opts').hidden=!pier;
+$('plan').textContent=pier?'Reservation deposit '+M(pr):rent?'Reserve for $2 (Rs 200)':'One time purchase '+M(pr);
+$('plantext').textContent=pier?'One time deposit equal to one month (non-refundable). Monthly service is billed separately.':rent?'Then '+M(pr)+' per month.':'Installed free on your pier.';
+$('thumbs').innerHTML=[im].map(x=>`<img class="t" src="${x}" alt="">`).join('');
 $('thumbs').onclick=e=>{if(e.target.src)$('photo').src=e.target.src};
-[['No',0],['HD CCTV Camera',27],['Mono / OSC Camera',300]].forEach((a,i)=>{const b=document.createElement('button');b.textContent=a[0]+(a[1]?' (+$'+a[1]+')':'');if(!i)b.className='on';b.onclick=()=>{extra=a;[...$('adds').children].forEach(c=>c.className='');b.className='on'};$('adds').append(b)});
+[['No',0],['HD CCTV Camera',27],['Mono / OSC Camera',300]].forEach((a,i)=>{const b=document.createElement('button');b.textContent=a[0]+(a[1]?' (+'+M(a[1])+')':'');if(!i)b.className='on';b.onclick=()=>{extra=a;[...$('adds').children].forEach(c=>c.className='');b.className='on'};$('adds').append(b)});
 let h='<p>'+d+'</p>';
-if(pier){h+='<p>Deposit $'+pr+' once, then $'+pr+' per month. 6 months minimum.</p><h3>Please be aware</h3><ul>'+(id=='mini'?'<li>iOptron CEM and EQ5/EQ6 mounts do not fit on Mini piers.</li><li>Piggyback and side by side systems are not accommodated.</li><li>The only flat panel allowed is the DeepSkyDad OFP2.</li>':'<li>Check your swing diameter before you reserve.</li>')+'</ul><p><b>Swing diameter limit:</b> '+sw+'</p><p><b>Basic technical support (included):</b> lens caps for calibration frames, reseating USB cables, power cycling and sanity checks.</p><p><b>Advanced technical support ($5 / Rs 500 per hour):</b> collimation, tip tilt, extra polar alignments, setup or filter changes, camera rotation and remote tech support.</p><p><b>Disassembly fee:</b> $149</p>'}
+if(pier){h+='<p>Deposit '+M(pr)+' once, then '+M(pr)+' per month. 6 months minimum.</p><h3>Please be aware</h3><ul>'+(id=='mini'?'<li>iOptron CEM and EQ5/EQ6 mounts do not fit on Mini piers.</li><li>Piggyback and side by side systems are not accommodated.</li><li>The only flat panel allowed is the DeepSkyDad OFP2.</li>':'<li>Check your swing diameter before you reserve.</li>')+'</ul><p><b>Swing diameter limit:</b> '+sw+'</p><p><b>Basic technical support (included):</b> lens caps for calibration frames, reseating USB cables, power cycling and sanity checks.</p><p><b>Advanced technical support ($5 / Rs 500 per hour):</b> collimation, tip tilt, extra polar alignments, setup or filter changes, camera rotation and remote tech support.</p><p><b>Disassembly fee:</b> $149 (approx. Rs 14,150)</p>'}
 $('desc').innerHTML=h;
-function item(){const q=Math.max(1,+$('qty').value||1),e=pier?extra:['No',0];return{n,q,a:e[0],t:(pr+e[1])*q}}
-function draw(){$('count').textContent=cart.length;$('f').hidden=!cart.length;$('items').innerHTML=cart.length?cart.map((c,i)=>`<div class="box">${c.n} × ${c.q}, add on: ${c.a}, $${c.t} <button data-i="${i}">Remove</button></div>`).join(''):'<p>Your cart is empty.</p>';try{localStorage.setItem('vrcart',JSON.stringify(cart))}catch(e){}}
+function item(){const q=Math.max(1,+$('qty').value||1),e=pier?extra:['No',0];return{n,q,a:e[0],t:(pr+e[1])*q,r:(INR[pr]+INR[e[1]])*q}}
+function draw(){$('count').textContent=cart.length;$('f').hidden=!cart.length;$('items').innerHTML=cart.length?cart.map((c,i)=>`<div class="box">${c.n} × ${c.q}, add on: ${c.a}, $${c.t} (Rs ${c.r.toLocaleString("en-IN")}) <button data-i="${i}">Remove</button></div>`).join(''):'<p>Your cart is empty.</p>';try{localStorage.setItem('vrcart2',JSON.stringify(cart))}catch(e){}}
 $('add').onclick=()=>{cart.push(item());draw();$('add').textContent='ADDED TO CART'};
 $('buy').onclick=()=>{cart.push(item());draw();$('cart').scrollIntoView()};
 $('items').onclick=e=>{if(e.target.dataset.i){cart.splice(e.target.dataset.i,1);draw()}};
-$('f').onsubmit=e=>{e.preventDefault();const m=['New order',...cart.map(c=>`${c.n} x${c.q}, add on: ${c.a}, $${c.t}`),'Payment: '+$('pay').value,'Name: '+$('nm').value,'Phone: '+$('ph').value,'City: '+$('city').value].join('\n');location.href='https://wa.me/919315541034?text='+encodeURIComponent(m)};
-$('more').innerHTML=Object.keys(P).filter(x=>x!=id).slice(0,5).map(x=>`<a href="product.html?p=${x}"><img src="${P[x][2]}" alt=""><br>${P[x][0]}<br>$${P[x][1]}</a>`).join('');
+$('f').onsubmit=e=>{e.preventDefault();const m=['New order',...cart.map(c=>`${c.n} x${c.q}, add on: ${c.a}, $${c.t} (Rs ${c.r})`),'Payment: '+$('pay').value,'Name: '+$('nm').value,'Phone: '+$('ph').value,'City: '+$('city').value].join('\n');location.href='https://wa.me/919315541034?text='+encodeURIComponent(m)};
+$('more').innerHTML=['seestar','mini','lite','standard','heavy'].map(x=>`<a href="product.html?p=${x}"><img src="${P[x][2]}" alt=""><br>${P[x][0]}<br>${M(P[x][1])}</a>`).join('');
 const X={
 seestar:['Best for first time remote observers with a small smart telescope. Your scope sits on a shared bar and you control it through its app.','ZWO Seestar S30, S50, S30 Pro, S50 Pro and DwarfLab Mini','Shared bar, not a dedicated pier'],
 mini:['Best for a small, light rig. It suits wide field imaging of large nebulae and galaxies with a short refractor or camera lens.','Small refractors and camera lenses on harmonic mounts','No iOptron CEM or EQ5/EQ6 mounts, no piggyback or side by side'],
-lite:['A good step up when your rig is too big for a Mini pier. It is the first pier size that supports piggyback and side by side setups.','Small to mid refractors, Newtonians, RCs and SCTs on mounts such as AM5, AM7, CEM70 and EQ6','One rig per space'],
-standard:['Made for serious deep sky imaging with mid to large telescopes and heavier mounts.','Mounts such as AM7, Astro-Physics Mach2, Paramount MX and CEM70','One rig per space'],
-heavy:['For the largest instruments that need the most space and support.','180 mm refractors and 14 inch CDKs or SCTs on mounts such as Planewave L-350 and Paramount ME II','One rig per space'],
+lite:['A good step up when your rig is too big for a Mini pier. ','Refractors, 5″ / 6″ Newtonians, RCs and SCTs on AM3 / EQ3 / similar mounts','One rig per space'],
+standard:['Made for serious deep sky imaging with mid to large telescopes and heavier mounts.','Mid size refractors, SCTs, 8″ / 10″ Newtonians on AM5 / EQ5 / similar mounts','One rig per space'],
+heavy:['For the largest instruments that need the most space and support.','Large refractors, SCTs, RCs, 12″ / 14″ Newtonians on Dob / heavy mounts','One rig per space'],
 s30:['A compact smart telescope you can use without buying or shipping any equipment. EQ wedge included.','Beginners who want to start quickly','Monthly plan. Ask us about the current lead time.'],
 s50:['A larger aperture smart telescope than the S30, run from your phone. EQ wedge included.','Beginners who want more reach for galaxies and nebulae','Monthly plan. Ask us about availability.'],
 cam662:['A camera with mounting bracket that shows your mount and rig up close, so you can check slews, cables and dew.','Any of our piers, new or existing','Free installation'],
 cam676:['An ultra wide camera with mounting bracket that shows your rig and the sky around it.','Any of our piers, new or existing','Free installation']};
 const rows=[['About',X[id][0]],[cam?'Fits':'Suitable for',X[id][1]],['Good to know',X[id][2]]];
-if(pier){rows.push(['Swing diameter',sw],['Included','Mounting point, 24/7 power, internet and basic technical support'],['Price','$'+pr+' per month, plus a one time deposit of $'+pr],['How it works','Reserve, send your equipment, we install and align it, then you image from home'])}else rows.push(['Price','$'+pr+mo]);
+if(pier){rows.push(['Swing diameter',sw],['Included','Mounting point, 24/7 power, internet and basic technical support'],['Price',M(pr)+' per month, plus a one time deposit of '+M(pr)],['How it works','Reserve, send your equipment, we install and align it, then you image from home'])}else rows.push(['Price',M(pr)+mo]);
 $('info').innerHTML='<table>'+rows.map(r=>`<tr><td>${r[0]}</td><td>${r[1]}</td></tr>`).join('')+'</table>';
 draw();
 </script></body></html>
